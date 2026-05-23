@@ -1,5 +1,5 @@
 # Street Racing - Unity Game
-![Game Gif](https://github.com/lcscout/street-racing-unity/blob/main/SR-Gif_Compressed.gif "Game Gif")
+![Game Gif](https://github.com/7amitesh/StreetRush3D/blob/main/SR-Gif_Compressed.gif)
 
 Open sourced under the [MIT license](https://github.com/lcscout/street-racing-unity/blob/main/LICENSE).
 
